@@ -1,0 +1,18 @@
+# ==============================================================================
+# LEXI BLOOM — Root Docker Compose Entrypoint (Architectural Placeholder)
+# ==============================================================================
+#
+# Architectural Rule:
+#   The canonical Docker and container orchestration definitions for LEXI BLOOM
+#   are maintained under `INFRASTRUCTURE/docker/` to prevent maintaining two
+#   competing Docker configurations.
+#
+# Phase 1 Notice:
+#   No containers are configured or started in this phase.
+#
+# Planned Phase 2 Usage:
+#   Once `INFRASTRUCTURE/docker/compose.dev.yml` is authored, this root file
+#   will either delegate via Compose `include:` to:
+#     - INFRASTRUCTURE/docker/compose.dev.yml
+#   or serve as a thin local override referencing `INFRASTRUCTURE/docker/`.
+# ==============================================================================

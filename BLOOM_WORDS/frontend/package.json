@@ -1,0 +1,7 @@
+{
+  "name": "@lexi-bloom/bloom-words-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "BLOOM WORDS feature frontend module (mounted by FRONTEND shell)"
+}

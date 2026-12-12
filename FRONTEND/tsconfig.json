@@ -1,0 +1,48 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "baseUrl": ".",
+    "paths": {
+      "@frontend/*": ["./src/*"],
+      "@bloom-reader/*": ["../BLOOM_READER/frontend/src/*"],
+      "@bloom-simplify/*": ["../BLOOM_SIMPLIFY/frontend/src/*"],
+      "@bloom-voice/*": ["../BLOOM_VOICE/frontend/src/*"],
+      "@bloom-visual/*": ["../BLOOM_VISUAL/frontend/src/*"],
+      "@bloom-quiz/*": ["../BLOOM_QUIZ/frontend/src/*"],
+      "@bloom-words/*": ["../BLOOM_WORDS/frontend/src/*"],
+      "@bloom-notes/*": ["../BLOOM_NOTES/frontend/src/*"],
+      "@bloom-lens/*": ["../BLOOM_LENS/frontend/src/*"],
+      "@shared/*": ["../SHARED/*"],
+      "react": ["./node_modules/@types/react"],
+      "react/jsx-runtime": ["./node_modules/@types/react/jsx-runtime"],
+      "react-dom": ["./node_modules/@types/react-dom"],
+      "react-dom/client": ["./node_modules/@types/react-dom/client"],
+      "*": ["./node_modules/*", "./node_modules/@types/*"]
+    }
+  },
+  "include": [
+    "src",
+    "../BLOOM_READER/frontend/src",
+    "../BLOOM_SIMPLIFY/frontend/src",
+    "../BLOOM_VOICE/frontend/src",
+    "../BLOOM_VISUAL/frontend/src",
+    "../BLOOM_QUIZ/frontend/src",
+    "../BLOOM_WORDS/frontend/src",
+    "../BLOOM_NOTES/frontend/src",
+    "../BLOOM_LENS/frontend/src"
+  ]
+}

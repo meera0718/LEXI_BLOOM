@@ -1,0 +1,7 @@
+{
+  "name": "@lexi-bloom/bloom-visual-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "BLOOM VISUAL feature frontend module (mounted by FRONTEND shell)"
+}

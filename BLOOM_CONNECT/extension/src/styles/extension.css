@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #fff8ee;
+  color: #384553;
+  font-family: "Atkinson Hyperlegible", "Lexend", Verdana, Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+}
+
+*:focus-visible {
+  outline: 2px solid #719d91;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

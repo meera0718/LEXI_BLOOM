@@ -1,0 +1,7 @@
+{
+  "name": "@lexi-bloom/bloom-lens-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "BLOOM LENS universal learning transformation frontend module (mounted by FRONTEND shell)"
+}

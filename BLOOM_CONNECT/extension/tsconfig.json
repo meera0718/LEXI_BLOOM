@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "baseUrl": ".",
+    "paths": {
+      "@connect/*": ["./src/*"],
+      "@connect-shared/*": ["../shared/*"],
+      "@bloom-voice/*": ["../../BLOOM_VOICE/frontend/src/*"]
+    }
+  },
+  "include": ["src", "../shared", "tests", "../../BLOOM_VOICE/frontend/src/speech_engine/webSpeechAdapter.ts", "../../BLOOM_VOICE/frontend/src/utils/sentenceSplitter.ts", "../../BLOOM_VOICE/frontend/src/types/voice.ts"]
+}

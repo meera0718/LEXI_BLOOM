@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lexi-bloom-workspace"
+version = "0.1.0"
+description = "LEXI BLOOM multi-system Python workspace integrating BACKEND, SHARED, FILE_STORAGE, DATABASE, and BLOOM_* packages."
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = [
+    "AI_ENGINE*",
+    "BACKEND*",
+    "BLOOM_CONNECT*",
+    "BLOOM_LENS*",
+    "BLOOM_NOTES*",
+    "BLOOM_QUIZ*",
+    "BLOOM_READER*",
+    "BLOOM_SIMPLIFY*",
+    "BLOOM_VISUAL*",
+    "BLOOM_VOICE*",
+    "BLOOM_WORDS*",
+    "DATABASE*",
+    "FILE_STORAGE*",
+    "SHARED*",
+]
+exclude = ["FRONTEND*", "INFRASTRUCTURE*", "DOCUMENTATION*", "TESTING*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["BLOOM_READER/backend/tests"]
+addopts = "-ra -q"

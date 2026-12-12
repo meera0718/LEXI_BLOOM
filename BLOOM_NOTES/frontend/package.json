@@ -1,0 +1,7 @@
+{
+  "name": "@lexi-bloom/bloom-notes-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "BLOOM NOTES feature frontend module (mounted by FRONTEND shell)"
+}

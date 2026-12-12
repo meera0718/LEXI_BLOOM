@@ -1,0 +1,7 @@
+{
+  "name": "@lexi-bloom/bloom-quiz-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "BLOOM QUIZ feature frontend module (mounted by FRONTEND shell)"
+}
