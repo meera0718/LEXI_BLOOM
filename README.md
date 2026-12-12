@@ -1,135 +1,351 @@
-# LEXI BLOOM — Dyslexia-Friendly AI Learning Ecosystem
+# 🌸 LEXI BLOOM
+### Dyslexia-Friendly AI Learning Ecosystem
 
-> *"Read differently. Understand deeply. Learn confidently. Bloom brilliantly."*
+**"Read differently. Understand deeply. Learn confidently. Bloom brilliantly."**
 
-**Status:** Active Development — **BLOOM READER**, **BLOOM SIMPLIFY**, **BLOOM VOICE**, **BLOOM VISUAL**, **BLOOM QUIZ**, **BLOOM WORDS**, **BLOOM NOTES**, **BLOOM LENS**, and **BLOOM CONNECT** (Chrome Extension MV3 + Backend Integration, Central Auth, `AI_ENGINE`, `FILE_STORAGE`, and Alembic DB Migrations) are implemented.
+LEXI BLOOM is a full-stack, AI-powered learning ecosystem designed to support students with dyslexia and diverse reading and learning preferences. It transforms educational content into accessible, personalized, and interactive learning experiences.
 
-See [`DOCUMENTATION/development_guides/running-bloom-reader-and-simplify.md`](DOCUMENTATION/development_guides/running-bloom-reader-and-simplify.md), [`DOCUMENTATION/features/`](DOCUMENTATION/features/), and [`BLOOM_CONNECT/README.md`](BLOOM_CONNECT/README.md) for setup, migration, extension loading, and test commands.
+**Project Status:** Active Development
 
----
+**Implemented learning systems:** BLOOM READER, BLOOM SIMPLIFY, BLOOM VOICE, BLOOM VISUAL, BLOOM QUIZ, BLOOM WORDS, BLOOM NOTES, BLOOM LENS, and BLOOM CONNECT.
 
-## 1. What Is LEXI BLOOM?
+The ecosystem also includes a unified React frontend, FastAPI backend, centralized authentication foundation, AI_ENGINE, FILE_STORAGE, and centralized Alembic database migrations.
 
-**LEXI BLOOM** is a full-stack, AI-powered learning ecosystem built specifically to help students with dyslexia and diverse reading and learning preferences understand, process, organize, and retain educational information.
-
-Rather than forcing every learner through dense, rigid walls of text, LEXI BLOOM adapts educational materials to each student's accessibility profile and transforms source content into clear, multi-modal learning experiences backed by persistent cloud storage and databases.
-
----
-
-## 2. Product Vision
-
-Every student deserves educational tools designed for how their brain actually reads, listens, visualizes, and remembers. LEXI BLOOM combines dyslexia-friendly typography and focus ergonomics with grounded, meaning-preserving AI transformations so students can move seamlessly from passive frustration to active comprehension and confident revision.
+For setup and development instructions, see:
+- [Development Guide: BLOOM READER and BLOOM SIMPLIFY](DOCUMENTATION/development_guides/running-bloom-reader-and-simplify.md)
+- [Feature Documentation](DOCUMENTATION/features/)
+- [BLOOM CONNECT Documentation](BLOOM_CONNECT/README.md)
 
 ---
 
-## 3. The Three Connected Ecosystem Components
+## 1. 🌱 The Problem
 
-1. **LEXI BLOOM Web Application (`FRONTEND/` + `BACKEND/` + `BLOOM_*`)**  
-   The core full-stack learning platform with student accounts, saved accessibility preferences, document uploads, learning history, and interactive study workspaces.
-2. **LEXI BLOOM CONNECT Chrome Extension (`BLOOM_CONNECT/`)**  
-   A Manifest V3 browser extension bringing dyslexia-friendly reading overlays, selected-text actions, synced preferences, PDF handoff, and optional compatible study-site integrations directly into the browser.
-3. **BLOOM LENS Universal AI Learning Transformation Engine (`BLOOM_LENS/`)**  
-   The central orchestration engine that transforms a single document, text selection, or webpage into a coordinated, source-grounded learning package across all seven learning features.
+Traditional educational platforms often present information through dense paragraphs, complex vocabulary, rigid layouts, and text-heavy learning materials.
+
+For students with dyslexia and different learning preferences, these experiences can create barriers to:
+
+- Reading and processing lengthy educational content.
+- Understanding complex vocabulary and concepts.
+- Following information presented in large blocks of text.
+- Organizing information for revision and retention.
+- Converting written information into visual or auditory learning experiences.
+
+Students should not have to struggle with the format of information before they can understand its meaning.
+
+## 2. 💡 The Solution
+
+LEXI BLOOM transforms traditional educational materials into accessible, multimodal learning experiences.
+
+It combines dyslexia-friendly reading tools with AI-powered learning assistance to help students:
+
+- Read using customizable typography, spacing, and reading environments.
+- Listen to educational content with synchronized highlighting.
+- Simplify complex language without losing the original meaning.
+- Understand concepts through visual representations.
+- Practice knowledge using personalized quizzes.
+- Explore vocabulary through contextual explanations.
+- Organize information into structured notes.
+- Transform one learning source into multiple coordinated study resources.
+
+The platform is designed to make learning more accessible, understandable, and engaging.
+
+## 3. 🌷 Product Vision
+
+Every student deserves educational tools designed around how they read, listen, visualize, understand, and remember.
+
+LEXI BLOOM brings together accessibility-focused design, AI-assisted comprehension, and interconnected learning tools in one ecosystem.
+
+Its vision is to help students move from passive reading to active understanding, meaningful engagement, and confident revision.
 
 ---
 
-## 4. The Seven Core Learning Features
+## 4. 🧩 The Three Connected Ecosystem Components
 
-| Feature Folder | Purpose |
+### 4.1 LEXI BLOOM Web Application
+
+**Location:** `FRONTEND/`, `BACKEND/`, and `BLOOM_*/`
+
+The central learning platform provides:
+
+- Student accounts and authentication.
+- Personalized accessibility preferences.
+- Document uploads and reading workspaces.
+- Individual feature dashboards.
+- Learning history and saved resources.
+- Interactive learning and revision tools.
+- Centralized AI and storage integration.
+
+### 4.2 LEXI BLOOM CONNECT
+
+**Location:** `BLOOM_CONNECT/`
+
+A Chrome Extension built using **Chrome Manifest V3** that brings LEXI BLOOM into the browsing experience.
+
+Its capabilities include:
+
+- Capturing webpage content and selected text.
+- Accessing learning tools from supported websites.
+- Sending captured content to LEXI BLOOM.
+- PDF and webpage content handoff where supported.
+- Opening the learning companion and learning library.
+- Integrating with the central backend and authentication system.
+
+BLOOM CONNECT acts as the universal browser access and content-capture layer for the learning ecosystem.
+
+### 4.3 BLOOM LENS Universal AI Learning Transformation Engine
+
+**Location:** `BLOOM_LENS/`
+
+BLOOM LENS is the orchestration engine that coordinates the learning features.
+
+It takes a document, selected text, or supported webpage and transforms the source into a connected learning package.
+
+Instead of using separate tools independently, students can access multiple learning formats from one source.
+
+---
+
+## 5. 🌼 The Nine Core Learning Features
+
+| Feature | Purpose |
 |---|---|
-| `BLOOM_READER/` | Dyslexia-friendly reader with customizable fonts, spacing, tints, reading ruler, line/paragraph focus, keyword highlighting, and PDF/document reading. |
-| `BLOOM_VOICE/` | Text-to-speech and audio lessons with voice/speed controls, repeat-sentence, and synchronized sentence/word highlighting. |
-| `BLOOM_SIMPLIFY/` | AI language simplification at adjustable explanation depths with side-by-side comparison, key concept extraction, and strict meaning preservation. |
-| `BLOOM_VISUAL/` | Interactive mind maps, concept maps, flowcharts, and process diagrams with editable nodes and export support. |
-| `BLOOM_QUIZ/` | Grounded revision quizzes (MCQ, true/false, fill-in-the-blank, short answer) with adjustable difficulty, read-aloud questions, explanations, and score history. |
-| `BLOOM_WORDS/` | Contextual vocabulary extraction, plain definitions, example sentences, syllable breakdown, pronunciation, flashcards, and a personal vocabulary bank. |
-| `BLOOM_NOTES/` | Structured AI-generated notes, headings, bullet summaries, personal annotations, dictation support, organization, and exports. |
+| **BLOOM READER** | Dyslexia-friendly reading with customizable typography, spacing, background tints, reading ruler, focus tools, highlighting, and document reading. |
+| **BLOOM VOICE** | Text-to-speech with voice and speed controls, repeat-sentence functionality, and synchronized sentence and word highlighting. |
+| **BLOOM SIMPLIFY** | AI-powered language simplification with adjustable explanation depth, key concepts, and original-versus-simplified comparison. |
+| **BLOOM VISUAL** | Interactive mind maps, concept maps, flowcharts, and visual summaries with editable nodes and export support. |
+| **BLOOM QUIZ** | AI-generated revision quizzes, including MCQs, true/false, fill-in-the-blank, and short-answer questions, with explanations and score history. |
+| **BLOOM WORDS** | Contextual vocabulary explanations, examples, syllable breakdown, pronunciation, flashcards, and a personal vocabulary bank. |
+| **BLOOM NOTES** | Structured notes, summaries, headings, annotations, dictation support, organization, and export functionality. |
+| **BLOOM LENS** | Coordinates multiple learning transformations into one source-grounded learning package. |
+| **BLOOM CONNECT** | Browser-based access to LEXI BLOOM through a Chrome Manifest V3 extension and central backend integration. |
 
 ---
 
-## 5. BLOOM LENS (`BLOOM_LENS/`)
+## 6. 🔍 BLOOM LENS: Universal AI Learning Transformation Engine
 
-`BLOOM_LENS/` is **not** a generic chatbot—it is a structured multi-stage transformation pipeline. Given one uploaded document, selected text, or supported webpage, `BLOOM_LENS` extracts and segments the content, applies the student's accessibility/learning preferences, and orchestrates `AI_ENGINE/` plus the seven `BLOOM_*` features to assemble one linked learning package:
+BLOOM LENS is not a generic chatbot. It is a structured, multi-stage learning transformation pipeline.
 
-1. Simplified reading
-2. Audio lesson
-3. Visual mind map
-4. Key concepts
-5. Vocabulary explanations
-6. Structured notes
-7. Revision quiz
+### How it works
 
-Every generated artifact preserves original meaning and maps back to its relevant source sections via `BLOOM_LENS/source_mapping/`.
+1. **Source Input:** Accepts an uploaded document, selected text, or supported webpage.
+2. **Content Extraction:** Extracts and segments the source material.
+3. **Learning Preferences:** Applies the student's accessibility and learning preferences where supported.
+4. **AI Orchestration:** Coordinates the AI_ENGINE and the relevant BLOOM learning modules.
+5. **Transformation:** Generates multiple learning resources.
+6. **Source Mapping:** Connects generated content to its relevant original source sections.
+7. **Persistence:** Saves learning outputs for later access.
+
+### Learning Package Outputs
+
+A coordinated learning package can include:
+
+- Simplified reading material.
+- Audio learning content.
+- Visual mind maps.
+- Key concepts and explanations.
+- Contextual vocabulary.
+- Structured study notes.
+- Revision quizzes.
+
+BLOOM LENS uses source mapping to maintain connections between generated learning resources and their original content through `BLOOM_LENS/source_mapping/`.
+
+The goal is to preserve the meaning of the source while making the information easier to understand and use.
 
 ---
 
-## 6. Intended Technology Stack
+## 7. 🛠️ Technology Stack
 
-| Layer | Planned Technologies |
+| Layer | Technologies |
 |---|---|
-| **Frontend** | React, TypeScript, Vite, Tailwind CSS |
-| **Visual Learning** | React Flow, Mermaid (where suitable) |
-| **Backend** | Python, FastAPI, Pydantic, SQLAlchemy |
-| **Database** | Central PostgreSQL database, Alembic migrations (`DATABASE/migrations/`) |
-| **Authentication** | Argon2 password hashing, secure session/token architecture |
-| **AI Integration** | Provider-independent server-side adapter layer (`AI_ENGINE/`), structured outputs, safety & meaning validation |
-| **Document Processing** | PyMuPDF, OCR integration where required |
-| **Voice / TTS** | Web Speech API (initial browser option), optional cloud TTS providers |
-| **Browser Extension** | TypeScript, Chrome Manifest V3 (`BLOOM_CONNECT/`) |
-| **Infrastructure** | Docker (`INFRASTRUCTURE/docker/`), managed cloud hosting, optional Redis, private S3-compatible object storage, GitHub Actions |
+| Frontend | React, TypeScript, Vite, Tailwind CSS |
+| Visual Learning | React Flow, Mermaid where suitable |
+| Backend | Python, FastAPI, Pydantic, SQLAlchemy |
+| Database | PostgreSQL architecture, Alembic migrations |
+| Authentication | Argon2 password hashing and secure session/token architecture |
+| AI Integration | Provider-independent AI adapters, structured outputs, validation |
+| Document Processing | PyMuPDF and OCR integration |
+| OCR | Tesseract OCR |
+| Voice / TTS | Web Speech API and supported TTS integrations |
+| Browser Extension | TypeScript, Chrome Manifest V3 |
+| Infrastructure | Docker, optional Redis, Nginx, cloud-compatible storage |
+| Testing | Pytest, Vitest, Playwright, integration and extension tests |
+| Version Control | Git and GitHub |
+
+### Core Technology Directories
+
+- `AI_ENGINE/`: Centralized AI provider integration.
+- `DATABASE/`: Database configuration and migration management.
+- `FILE_STORAGE/`: File storage and access-control infrastructure.
+- `SHARED/`: Shared contracts, types, and application schemas.
+- `INFRASTRUCTURE/`: Deployment and infrastructure configuration.
 
 ---
 
-## 7. Repository Folder Responsibilities
+## 8. 🏗️ System Architecture
 
-All 19 major systems sit directly at the repository root for clear ownership and effortless navigation:
+LEXI BLOOM follows a modular architecture with centralized application foundations and feature-specific ownership.
+
+### Architecture Overview
+
+```text
+                    LEXI BLOOM ECOSYSTEM
+                            |
+             +--------------+--------------+
+             |              |              |
+        WEB APP       BLOOM CONNECT    BLOOM LENS
+             |          CHROME EXT.    ORCHESTRATION
+             |              |              |
+             +--------------+--------------+
+                            |
+                     CENTRAL BACKEND
+                        FastAPI
+                            |
+          +-----------------+-----------------+
+          |                 |                 |
+      AUTHENTICATION    FEATURE ROUTERS     AI_ENGINE
+          |                 |                 |
+          |          +------+-------+         |
+          |          |              |         |
+          |       BLOOM_*       BLOOM_*       |
+          |       MODULES       MODULES       |
+          |          |              |         |
+          +----------+--------------+---------+
+                            |
+                 CENTRAL DATABASE
+                    PostgreSQL
+                            |
+                  ALEMBIC MIGRATIONS
+                            |
+                     FILE_STORAGE
+```
+
+### Architecture Principles
+
+**1. Feature Isolation Without Siloed Databases**
+
+Each `BLOOM_*` module owns its feature-specific frontend, backend, domain logic, types, and tests where applicable.
+
+All modules share the central database and backend infrastructure.
+
+**2. Zero Duplication**
+
+- Feature logic remains within its owning feature module.
+- `BACKEND/` provides the central application and registers feature routers.
+- `AI_ENGINE/` centralizes AI provider access.
+- `SHARED/` contains cross-feature contracts and shared definitions.
+
+**3. Single Source of Truth**
+
+- One central database configuration.
+- One authoritative Alembic migration system.
+- One canonical Docker configuration.
+- Shared authentication and storage foundations.
+
+**4. Security and Privacy First**
+
+- No secrets committed to Git.
+- AI API keys remain server-side.
+- User documents and private uploads are excluded from version control.
+- Authentication uses secure password hashing.
+- File access and permissions are handled through backend-controlled services.
+
+---
+
+## 9. 📁 Repository Folder Responsibilities
+
+All 19 major systems sit directly at the repository root for clear ownership and navigation.
 
 | Top-Level Folder | Responsibility |
 |---|---|
-| `FRONTEND/` | Central React + Vite web application shell, routing, auth UI, dashboard, and global preferences. |
-| `BACKEND/` | Central FastAPI app, shared middleware, auth foundation, and feature router registration. |
-| `DATABASE/` | Central PostgreSQL schemas, single authoritative `migrations/` dir, seeds, indexes, policies, and DB docs. |
-| `SERVER/` | Runtime environment configs (`development`, `staging`, `production`), logging, monitoring, health, and routing policies. |
-| `BLOOM_READER/` | Dyslexia-friendly reading feature (frontend, backend, processing, focus tools, tests). |
-| `BLOOM_VOICE/` | Text-to-speech & audio synchronization feature. |
-| `BLOOM_SIMPLIFY/` | AI language simplification & comprehension assistance feature. |
-| `BLOOM_VISUAL/` | Mind maps, concept maps, & visual diagramming feature. |
-| `BLOOM_QUIZ/` | AI-powered assessment, scoring, & revision history feature. |
-| `BLOOM_WORDS/` | Contextual vocabulary, syllable breakdown, & flashcards feature. |
-| `BLOOM_NOTES/` | Structured notes, annotations, dictation, & export feature. |
-| `BLOOM_LENS/` | Signature Universal AI Learning Transformation Engine orchestrating all seven features. |
-| `BLOOM_CONNECT/` | LEXI BLOOM CONNECT Chrome Extension (Manifest V3) & site compatibility adapters. |
-| `AI_ENGINE/` | Centralized, provider-independent AI client adapters, structured output validation, safety, and usage tracking. |
-| `FILE_STORAGE/` | Secure storage adapters, validation, access control, and local dev paths (never commit user uploads). |
-| `SHARED/` | Cross-system TypeScript/Python types, contracts, constants, preference schemas, events, and errors. |
-| `INFRASTRUCTURE/` | Canonical Docker configs (`docker/`), cloud-agnostic deployment, Redis, Nginx, and GitHub Actions CI/CD. |
-| `TESTING/` | Cross-system unit, integration, E2E, accessibility, security, performance, and extension tests. |
-| `DOCUMENTATION/` | Central technical architecture, DB, API, feature specs, accessibility, security, and ADR docs. |
+| `FRONTEND/` | Central React and Vite application, routing, authentication UI, dashboards, and global preferences. |
+| `BACKEND/` | Central FastAPI application, shared middleware, authentication foundation, and feature router registration. |
+| `DATABASE/` | Central database configuration, Alembic migrations, schemas, seeds, indexes, and database documentation. |
+| `SERVER/` | Runtime environment configuration, logging, monitoring, health checks, and routing policies. |
+| `BLOOM_READER/` | Dyslexia-friendly reading, document processing, and reading focus tools. |
+| `BLOOM_VOICE/` | Text-to-speech and synchronized audio functionality. |
+| `BLOOM_SIMPLIFY/` | AI-powered language simplification and comprehension assistance. |
+| `BLOOM_VISUAL/` | Mind maps, concept maps, and visual diagramming. |
+| `BLOOM_QUIZ/` | AI-powered assessments, scoring, and revision history. |
+| `BLOOM_WORDS/` | Contextual vocabulary, syllable breakdown, pronunciation, and flashcards. |
+| `BLOOM_NOTES/` | Structured notes, annotations, dictation, and exports. |
+| `BLOOM_LENS/` | Universal AI Learning Transformation Engine coordinating the learning modules. |
+| `BLOOM_CONNECT/` | Chrome Manifest V3 extension, browser capture, and site compatibility adapters. |
+| `AI_ENGINE/` | Centralized AI provider adapters, structured output validation, and usage tracking. |
+| `FILE_STORAGE/` | Secure storage adapters, validation, access control, and local development storage. |
+| `SHARED/` | Cross-system TypeScript/Python types, contracts, constants, preferences, and events. |
+| `INFRASTRUCTURE/` | Docker configurations, deployment infrastructure, Redis, Nginx, and CI/CD. |
+| `TESTING/` | Unit, integration, E2E, accessibility, security, performance, and extension tests. |
+| `DOCUMENTATION/` | Technical architecture, database, API, feature, accessibility, security, and development documentation. |
 
 ---
 
-## 8. High-Level Architecture Principles
+## 10. 🚀 Development Progress
 
-- **Feature Isolation Without Siloed Databases:** Each `BLOOM_*` module owns its `frontend/`, `backend/`, domain logic, types, and tests, while sharing **one central PostgreSQL database** (`DATABASE/`) and **one central FastAPI entrypoint** (`BACKEND/`).
-- **Zero Duplication:** Feature code is never copied into `BACKEND/` or `SHARED/`. `BACKEND/` registers feature routers directly; `AI_ENGINE/` centralizes AI provider access; `SHARED/` holds only shared contracts.
-- **Single Source of Truth:** One migration directory (`DATABASE/migrations/`) and one canonical Docker setup (`INFRASTRUCTURE/docker/`).
-- **Security & Privacy First:** No secrets in Git, no real user documents in `FILE_STORAGE/`, server-side AI keys only, and Argon2 authentication.
+| Development Phase | Scope | Status |
+|---|---|---|
+| Phase 1 | Repository architecture, folder boundaries, configuration templates, and documentation foundations. | Complete |
+| Phase 2 | Central foundations, authentication, frontend shell, BLOOM READER, and BLOOM SIMPLIFY. | Implemented |
+| Phase 3 | BLOOM VOICE, BLOOM VISUAL, BLOOM QUIZ, and BLOOM WORDS. | Implemented |
+| Phase 4 | BLOOM NOTES and BLOOM LENS multi-feature orchestration. | Implemented |
+| Phase 5 | BLOOM CONNECT Chrome extension and backend integration. | Implemented |
+| Phase 6 | Production hardening, live PostgreSQL validation, comprehensive accessibility audits, load testing, and managed deployment. | Pending |
 
----
-
-## 9. Planned Development Phases
-
-- **Phase 1 (Complete):** Repository architecture, folder boundaries, READMEs, configuration templates, and architecture documentation.
-- **Phase 2 (Complete):** Core foundations (`DATABASE/migrations/`, `BACKEND/` FastAPI + Argon2 auth, `FRONTEND/` accessible shell, `SHARED/` contracts) + `BLOOM_READER` & `BLOOM_SIMPLIFY`.
-- **Phase 3 (Complete):** `BLOOM_VOICE` & `BLOOM_VISUAL`, followed by `BLOOM_QUIZ` & `BLOOM_WORDS`.
-- **Phase 4 (Complete):** `BLOOM_NOTES` & `BLOOM_LENS` (including unified multi-feature orchestration across all 7 learning engines and central Alembic migration `5e59077dade8`).
-- **Phase 5 (Complete):** Browser ecosystem (`BLOOM_CONNECT/` Chrome Manifest V3 extension, backend session/preference/ingest routes, and central Alembic migration `b0541655b421`).
-- **Phase 6 (Pending):** Live PostgreSQL / production cloud hardening, WCAG accessibility audits, load testing, and managed deployment.
+**Development note:** Implemented features are under active development and testing. Production readiness requires further validation of deployment infrastructure, database configuration, security, accessibility, and performance.
 
 ---
 
-## 10. Navigating the Repository
+## 11. 📚 Navigating the Repository
 
-- Start with [`DOCUMENTATION/README.md`](DOCUMENTATION/README.md) and [`DOCUMENTATION/architecture/system-architecture.md`](DOCUMENTATION/architecture/system-architecture.md) to understand system boundaries and Python/TypeScript integration conventions.
-- Read the `README.md` inside any top-level folder before adding code to understand what belongs there and what belongs elsewhere.
-- Check [`SHARED/README.md`](SHARED/README.md) before defining cross-boundary types or preference schemas.
+For developers and contributors:
+
+1. Start with [`DOCUMENTATION/README.md`](DOCUMENTATION/README.md).
+2. Review the [System Architecture](DOCUMENTATION/architecture/system-architecture.md).
+3. Read the relevant feature documentation inside `DOCUMENTATION/features/`.
+4. Read the `README.md` inside the top-level module before modifying that module.
+5. Review `SHARED/README.md` before defining cross-feature types or preference schemas.
+6. Review `BLOOM_CONNECT/README.md` for extension setup and loading instructions.
+
+---
+
+## 12. 🔐 Security and Configuration
+
+Before running the project:
+
+- Create a local `.env` using `.env.example` as a reference.
+- Configure database credentials and authentication secrets locally.
+- Configure the AI provider and API key on the backend.
+- Never commit `.env`, private keys, credentials, or user-uploaded documents.
+- Keep generated files, local databases, and virtual environments out of Git.
+- Follow the relevant development guide for migrations and startup commands.
+
+**Important:** `.env.example` contains placeholders only. It is not a production configuration.
+
+---
+
+## 13. 🧪 Testing and Validation
+
+LEXI BLOOM uses a combination of backend, frontend, integration, and browser-level testing.
+
+Relevant test areas include:
+
+- Backend API and service tests.
+- Database and migration validation.
+- Frontend component and workspace tests.
+- AI provider integration tests.
+- Document extraction and OCR tests.
+- BLOOM CONNECT extension tests.
+- End-to-end browser workflows.
+- Accessibility and responsive-layout validation.
+
+Refer to `TESTING/` and the relevant feature documentation for the current test commands and coverage.
+
+---
+
+## 14. 🌸 Our Goal
+
+LEXI BLOOM is built around one simple belief:
+
+**Learning should adapt to students, not the other way around.**
+
+By combining dyslexia-friendly design, AI-powered comprehension, visual learning, audio support, and connected study tools, LEXI BLOOM aims to make educational information more accessible and learning more confident.
+
+**Read differently. Understand deeply. Learn confidently. Bloom brilliantly.** 🌷
